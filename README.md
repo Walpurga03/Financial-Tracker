@@ -26,12 +26,6 @@ Eine einfache, lokale Webanwendung zum Verfolgen und Visualisieren von monatlich
 - LocalStorage für Datenpersistenz
 - Vitest für Unit Tests
 
-## Screenshots
-![Dashboard](https://via.placeholder.com/800x400?text=Dashboard)  
-![Chart](https://via.placeholder.com/800x400?text=Chart)
-
-## Demo
-Live Demo: [Deployed on Vercel](https://your-demo-link.vercel.app) oder GitHub Pages.
 
 ## Installation
 1. Repository klonen:
@@ -45,9 +39,7 @@ Live Demo: [Deployed on Vercel](https://your-demo-link.vercel.app) oder GitHub P
    npm install
    ```
 
-3. `.env` aus `.env.example` erstellen (optional für zukünftige APIs).
-
-4. Entwicklungsserver starten:
+3. Entwicklungsserver starten:
    ```bash
    npm run dev
    ```
@@ -105,9 +97,7 @@ Folge dem Code-Stil: Verwende Prettier für Formatierung, ESLint für Linting.
 - Befehle:
   - `npm run dev`: Entwicklungsserver starten.
   - `npm run build`: Für Produktion bauen.
-  - `npm run test`: Vitest-Tests ausführen.
 
-Committe keine sensiblen Daten (z.B. `.env`, persönliche Finanzen).
 
 ## Sicherheit
 - Alle Daten sind lokal; kein Cloud-Speicher.
